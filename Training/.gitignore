@@ -1,0 +1,39 @@
+# Build e output
+bin/
+obj/
+Debug/
+Release/
+
+# Rider IDE
+.idea/
+*.sln.iml
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# NuGet
+*.nupkg
+packages/
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# EF Core Migrations
+Migrations/
+
+# Configurazioni locali
+appsettings.Local.json
+appsettings.Development.json
+
+# Files generati
+*.db
+*.db-journal
+*.log
+
+# OS specific
+.DS_Store
+Thumbs.db
